@@ -7,6 +7,3 @@
 * ローカル環境
 
 
-# 参考
-
-https://solodev.io/solo-wiki/ 
